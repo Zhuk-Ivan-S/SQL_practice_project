@@ -84,7 +84,7 @@ plt.title('Offer Type of Cars in market')
 plt.legend()
 plt.show()
 
-# For next steps in analyse lets understand correlation of values in data
+#For next steps in analyse lets understand correlation of values in data
 print(df.describe())
 # Take just numerical data values
 df_num = df.select_dtypes('int64', 'float64')
